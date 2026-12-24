@@ -7,7 +7,7 @@ client sends the final submodel and the indices of public inputs on which
 the proxy and its local teacher agree. The cloud reconstructs the proxy
 and generates teacher answers for the retained inputs.
 
-![DUPLEX edge and cloud architecture](figures/architecture.png)
+![DUPLEX edge and cloud architecture](architecture/architecture.png)
 
 ## Code
 
